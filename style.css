@@ -1,0 +1,111 @@
+    :root{
+        --darkgreenalien:rgb(34, 89, 34);
+        --lightgreenalien:rgb(81, 243, 151);
+        --skinalien:rgba(210, 233, 222, 0.751);
+    }    
+
+        .stylegreen{
+            color: green;
+            background-color: aquamarine;
+        }
+
+        .namepage{
+            font-size: 3.0em;      
+        }
+
+        p{
+            text-indent: 30px;
+            font-size: 1.3em;
+        }
+
+        body{
+            margin: auto;
+            background-color:var(--skinalien);
+        }
+        header{
+            padding-top: 10px;
+            text-align: center;
+            color: white;
+            text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.50);
+            background-image:linear-gradient(to top, var(--darkgreenalien),var(--lightgreenalien));
+        }
+
+        img{
+            display: flex;
+            margin: auto;
+            justify-content: center;
+            align-content: center;
+        }
+
+        iframe{
+            width: 100%;
+            min-width: 200px;
+            min-height: 400px;
+            display: block;
+            margin: 0 auto;
+
+        }
+
+        nav{
+            display: flex;
+        }
+
+        nav button{
+            border: none;
+            color: white;
+            text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.50);
+            background-color: transparent;
+            
+        }
+
+        nav>button:hover{
+            transition-duration: 0.7s;
+            background-color: rgba(181, 255, 181, 0.427);
+        }
+
+        main,footer{
+            text-align: left;
+            min-width: 600px;
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px;
+            background-color: white;
+        }
+
+        footer{
+            margin-bottom: 20px;
+        }
+
+        main h1{  
+            color: green;
+            margin-top:0;
+        }
+        
+        aside{
+            background-color: rgb(196, 241, 241);
+            margin-top: 10px;
+        }
+
+        aside h3{
+            padding: 5px;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+            color: white;
+            background-color: green;
+            margin: 0px;
+        }
+
+        aside ul{
+            list-style-type: '\2714';
+            list-style-position: inside;
+            columns: 2;
+            padding: 5px;
+            margin: 0px;
+        }
+
+        a{
+            border-radius: 5px;
+            background-color: green;
+            color: white;
+            text-decoration: none;
+        }
