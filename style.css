@@ -65,7 +65,7 @@
 
         main,footer{
             text-align: left;
-            min-width: 600px;
+            min-width: 300px;
             max-width: 1200px;
             margin: auto;
             padding: 30px;
